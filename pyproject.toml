@@ -52,8 +52,15 @@ qdldl = "0.1.7.post5"                                     # later versions do no
 osqp = "0.6.3"
 cvxpy = { version = "1.5.3", extras = ["CVXOPT", "CBC"] }
 casadi = "3.6.5"
-sympy = "1.13.0"
+sympy = "1.13.3"                                          # torch needs >=1.13.3
 cloudpickle = "3.1.2"
+
+# reinforcement learning (ex15+); torch comes from the CPU-only index to keep the image small
+gymnasium = "1.4.0"
+# provides the Box2D module of LunarLander; gymnasium's own box2d extra pins box2d 2.3.10, which has
+# no linux arm64 wheel. box2d-py builds from source and needs swig (.devcontainer/dependencies-apt.txt)
+box2d-py = "2.3.8"
+torch = { version = "2.15.0", source = "pytorch-cpu" }
 
 # notebooks
 ipython = "8.26.0"
@@ -67,6 +74,11 @@ numpydantic = "1.7.0"
 # imports. Pin below 81 so `pkg_resources` is available in the built venv.
 setuptools = "<81"
 #wheel = "*"
+
+[[tool.poetry.source]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+priority = "explicit"
 
 
 [tool.poetry.scripts]

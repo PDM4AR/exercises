@@ -2,6 +2,8 @@
 build-essential
 cmake
 ffmpeg
+# builds box2d-py (LunarLander, ex15+)
+swig
 
 # for arm64
 gdal-bin

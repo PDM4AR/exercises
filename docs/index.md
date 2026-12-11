@@ -17,6 +17,8 @@ Welcome to PDM4AR programming exercises for autonomous robots :airplane: :helico
 * [Dynamic Programming](04-dynamicprogramming.md)
 * [Steering (Dubins Paths)](05-dubinspath.md)
 * [Collision Checking](06-collisionchecking.md)
+* [Tabular Reinforcement Learning](15-reinforcement_learning.md)
+* [Deep Reinforcement Learning](16-deep_reinforcement_learning.md)
 
 #### Group Exercises
 * [Spaceship Navigation and Docking](13-robust_spaceship_docking.md)
